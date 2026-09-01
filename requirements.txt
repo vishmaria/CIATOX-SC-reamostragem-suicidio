@@ -43,3 +43,27 @@ pillow==12.2.0
 pyparsing==3.3.2
 seaborn==0.13.2
 sidetable==0.9.1
+certifi==2026.7.22
+charset-normalizer==3.5.1
+duckdb==1.5.5
+geopandas==1.1.4
+idna==3.19
+pyogrio==0.13.0
+pyproj==3.7.2
+requests==2.34.2
+shapely==2.1.2
+sidrapy==0.1.4
+urllib3==2.7.0
+dython==0.7.12
+imbalanced-learn==0.14.2
+joblib==1.5.3
+narwhals==2.24.0
+scikit-learn==1.9.0
+scipy==1.18.0
+sklearn-compat==0.1.6
+threadpoolctl==3.6.0
+## The following requirements were added by pip freeze:
+cramjam==2.12.1
+fastparquet==2026.5.0
+fsspec==2026.7.0
+pyarrow==25.0.1
